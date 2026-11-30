@@ -1,0 +1,6 @@
+{
+  "name": "PRSE Research Workbench",
+  "description": "A lightweight model-agnostic Pre-Retrieval Semantic Enrichment (PRSE) laboratory, live BM25/RM3/Rocchio retrieval engine, LLM baseline comparator, and statistical evaluation workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
